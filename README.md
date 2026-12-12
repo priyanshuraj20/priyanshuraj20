@@ -73,8 +73,6 @@ I like working on products where the engineering decisions solve a real user or 
   <a href="https://github.com/priyanshuraj20/Rentora"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Rentora source"/></a>
 </p>
 
-<a href="https://rentora-sandy.vercel.app/"><img src="https://raw.githubusercontent.com/priyanshuraj20/Rentora/main/frontend/src/assets/hero/bike.jpg" alt="Rentora marketplace product preview" width="760"/></a>
-
 **Problem**  
 A marketplace needs more than listing discovery. Users also need dependable booking flows, secure payments, verified handovers, and up-to-date search results.
 
@@ -88,65 +86,37 @@ Built a peer-to-peer marketplace with location-aware discovery, booking lifecycl
 - Photo-gated, time-limited handover and return PIN workflow.
 
 **Impact**  
-Brings discovery, booking, payment, and handover into one connected workflow, while moving scheduled and slower tasks out of the main API request cycle.
+Connects discovery, booking, payment, and handover into one workflow, while moving scheduled and slower tasks out of the main API request cycle.
 
 <sub>Stack: Node.js · Express · React · MongoDB · Redis · BullMQ · Elasticsearch · Socket.IO · Razorpay</sub>
 
 <br/>
 
-### 02 · Voxa AI — Real-time multilingual speech translation
+### 02 · MoleculeIQ — Pharmaceutical research & drug repurposing
 
 <p>
-  <a href="https://voxa-ai-two.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Try%20Voxa%20AI-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Voxa AI"/></a>
-  <a href="https://github.com/priyanshuraj20/Voxa-ai"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Voxa AI source"/></a>
+  <a href="https://molecule-iq.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Explore%20MoleculeIQ-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore MoleculeIQ"/></a>
+  <a href="https://github.com/priyanshuraj20/MoleculeIq"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="MoleculeIQ source"/></a>
 </p>
 
-<a href="https://voxa-ai-two.vercel.app/"><img src="https://raw.githubusercontent.com/priyanshuraj20/Voxa-ai/main/Frontend/my-app/public/assets/landing_page.png" alt="Voxa AI landing page preview" width="760"/></a>
-
 **Problem**  
-Language barriers make live meetings, videos, and other browser audio difficult to follow when the speaker uses a different language.
+Drug research requires evidence from scattered clinical-trial records, scientific literature, regulatory data, patents, and repurposing sources. Reviewing these separately makes it difficult to form one traceable picture.
 
 **Solution**  
-Built a speech translation platform that captures microphone or browser-tab audio, transcribes speech, corrects the transcript, translates it, and generates spoken output. It also includes a PDF translation workflow and a Chrome extension for tab-audio capture.
+Built a pharmaceutical research platform that normalizes a drug query, coordinates five specialist research agents, streams research progress, calculates a provenance-aware opportunity score, and generates PDF and JSON research dossiers.
 
 **Engineering highlights**
-- FastAPI backend with REST, WebSocket, and Server-Sent Events workflows.
-- Streaming audio pipeline with Voice Activity Detection (VAD).
-- Speech processing with Whisper, transcript correction through Claude via OpenRouter, Azure translation, and ElevenLabs text-to-speech.
-- React, Vite, and TypeScript dashboard with Chrome Manifest V3 extension support.
+- Five specialist agents orchestrated through LangGraph, with parallel execution and isolated agent failures.
+- Evidence retrieval from ClinicalTrials.gov, Europe PMC, openFDA, PubChem, Open Targets, and ChEMBL.
+- Server-Sent Events (SSE) for live research progress.
+- Deterministic scoring that excludes simulated or unverified commercial estimates from verified score calculations.
+- Gemini-assisted narrative synthesis, Redis caching, and ReportLab PDF exports.
 
 **Impact**  
-Connects transcription, translation, and voice generation in one workflow, helping users follow multilingual audio without manually switching between separate tools.
+Brings multiple biomedical and regulatory evidence sources into one research workflow, while making data provenance and unavailable evidence explicit.
 
-<sub>Stack: Python · FastAPI · React · TypeScript · WebSockets · SSE · Whisper · Claude · Azure Translator · ElevenLabs · MongoDB</sub>
+<sub>Stack: Python · FastAPI · LangGraph · React · PostgreSQL · Redis · Gemini · SSE · ReportLab</sub>
 
-<br/>
-
-### 03 · HealthBridge — Safer appointment booking & payments
-
-<p>
-  <a href="https://hospital-appointment-app-steel.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Open%20HealthBridge-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Open HealthBridge"/></a>
-  <a href="https://github.com/priyanshuraj20/HealthBridge-AI-powered-Healthcare-Access-Hospital-Management-Platform"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="HealthBridge source"/></a>
-</p>
-
-<a href="https://hospital-appointment-app-steel.vercel.app/"><img src="https://raw.githubusercontent.com/priyanshuraj20/HealthBridge-AI-powered-Healthcare-Access-Hospital-Management-Platform/main/Frontend/public/images/screenshots/doctor_directory.png" alt="HealthBridge doctor directory preview" width="760"/></a>
-
-**Problem**  
-Appointment systems must prevent two patients from booking the same doctor slot, verify payments on the server, and ensure users can only modify their own appointments.
-
-**Solution**  
-Built a healthcare appointment application with doctor discovery, slot booking, JWT authentication, Razorpay payments, and follow-up management.
-
-**Engineering highlights**
-- PostgreSQL partial unique index to protect active appointment slots against concurrent booking.
-- Razorpay HMAC-SHA256 signature verification and idempotent order creation.
-- Ownership checks on appointment mutations to reduce IDOR risk.
-- Prisma transactions for booking workflows.
-
-**Impact**  
-Moves critical booking and payment checks to the backend and database, rather than relying on the client to enforce correctness.
-
-<sub>Stack: React · Node.js · Express · PostgreSQL · Prisma · Razorpay</sub>
 
 ---
 
