@@ -1,61 +1,183 @@
+<!--
+  Profile README for priyanshuraj20
+  Keep this page evidence-led: link only projects and demos that are live and accurate.
+-->
+
+<div align="center">
+
 # Priyanshu Raj
 
-**B.Tech CSE @ Parul University (2024–2028) · Backend & AI application developer**
+### Software Engineering Student · Backend & Full-Stack Developer
 
-I build backend-heavy products where the hard parts matter: concurrent bookings, secure payments, evidence-backed AI, and reliable async workflows. My recent projects are a multi-agent pharmaceutical research platform and a rental marketplace with geospatial discovery and multilingual voice search.
+I build products around real workflows — from location-aware discovery and secure booking to payment integrity and research automation.
 
-## Selected work
+<a href="https://github.com/priyanshuraj20"><img src="https://img.shields.io/badge/GitHub-priyanshuraj20-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/priyanshuraj2005"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="https://personal-portfolio-eight-red-13.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
 
-### [MoleculeIQ](https://github.com/priyanshuraj20/MoleculeIq) · [Live app](https://molecule-iq.vercel.app/)
-An AI-powered pharmaceutical research platform that turns a drug or molecule query into a research dossier.
+<br/>
 
-- Orchestrates **five LangGraph agents** across clinical trials, scientific literature, market data, patents, and drug repurposing.
-- Streams research progress to the React app with **Server-Sent Events**.
-- Labels data as real, simulated, or unavailable; the **0–100 opportunity score only uses verified sources**.
-- Normalizes drug brand names, caches reports in Redis, and exports PDF and JSON.
+![Profile views](https://komarev.com/ghpvc/?username=priyanshuraj20&style=flat-square&color=blueviolet)
+![Open to learning](https://img.shields.io/badge/Currently-Building%20%26%20Learning-2ea44f?style=flat-square)
 
-**Stack:** Python · FastAPI · LangGraph · React · Redis · Gemini · PostgreSQL
+</div>
 
-### [Rentora](https://github.com/priyanshuraj20/Rentora) · [Live app](https://rentora-sandy.vercel.app/)
-A peer-to-peer rental marketplace for discovering and booking nearby rentals.
+---
 
-- Uses **Elasticsearch** for geolocation-based listing search and **Socket.IO** for real-time messaging.
-- Runs booking, email, search-sync, and media-cleanup work asynchronously with **BullMQ and Redis**.
-- Adds Hindi, Hinglish, and English voice search with Sarvam AI speech-to-text and text-to-speech.
-- Implements JWT, role-based access control, and CSRF protection; fixed payment-replay and booking-cancellation IDOR issues.
+## 👋 A little about me
 
-**Stack:** Node.js · Express · MongoDB · Redis · BullMQ · Elasticsearch · Socket.IO
+I'm a third-year B.Tech Computer Science student at **Parul University**. I enjoy taking a problem apart, understanding its constraints, and building the backend workflows that make the product reliable.
 
-### [HealthBridge](https://github.com/priyanshuraj20/HealthBridge-AI-powered-Healthcare-Access-Hospital-Management-Platform) · [Live app](https://hospital-appointment-app-steel.vercel.app/)
-A healthcare appointment and payment app built around reliable booking flows.
+My interests centre on **backend engineering, full-stack development, problem solving, and practical Generative AI applications**. I care about the engineering decisions behind a feature — not just getting a screen to work.
 
-- Prevents two patients from claiming the same doctor slot with a PostgreSQL partial unique index.
-- Verifies Razorpay signatures server-side and makes order creation idempotent.
-- Protects appointment changes with role and ownership checks.
+## 🧰 Technologies & tools
 
-**Stack:** React · Node.js · Express · PostgreSQL · Prisma · Razorpay
+<p align="left">
+  <strong>Languages</strong><br/>
+  <img src="https://skillicons.dev/icons?i=java,js,python,sql" alt="Java, JavaScript, Python and SQL"/>
+</p>
 
-## What I work with
+<p align="left">
+  <strong>Frontend</strong><br/>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" alt="React, HTML, CSS, Tailwind and Vite"/>
+</p>
 
-- **Languages:** Python, JavaScript, Java, SQL
-- **Backend:** FastAPI, Node.js, Express, REST APIs, OAuth 2.0, JWT
-- **AI:** LangChain, LangGraph, RAG, AI agents, prompt engineering, Gemini, Sarvam AI
-- **Data & infrastructure:** PostgreSQL, MongoDB, MySQL, Redis, Elasticsearch, BullMQ
-- **Frontend:** React, HTML, CSS
-- **Computer science:** DSA, OOP, DBMS, operating systems
+<p align="left">
+  <strong>Backend & APIs</strong><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Node.js, Express and FastAPI"/>
+</p>
 
-## Highlights
+<p align="left">
+  <strong>Data & infrastructure</strong><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,mysql,elasticsearch,docker,git,github" alt="MongoDB, PostgreSQL, Redis, MySQL, Elasticsearch, Docker, Git and GitHub"/>
+</p>
 
-- **1,000+** DSA problems solved across LeetCode, GeeksforGeeks, and CodeChef
-- **LeetCode peak rating:** 1908 · Top 6.43%
-- **CodeChef rating:** 1575
-- **Flipkart GRiD 8.0:** National Pre-Finalist
-- **B.Tech CSE:** Parul University · CGPA 8.72/10
+<p align="left">
+  <strong>AI application development</strong><br/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-Graph%20workflows-6B46C1?style=flat-square" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/RAG- Retrieval%20Augmented%20Generation-4B5563?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+</p>
 
-## Certifications
+---
 
-Python (IBM Developer Skills Network) · Claude Code 101 (Anthropic) · Java Basic (HackerRank) · AI Fundamentals (Cisco)
+## 🚀 What I've built
 
-## Links
+I prefer projects where the technical work is tied to a clear user or system problem.
 
-[Portfolio](https://personal-portfolio-eight-red-13.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/priyanshuraj2005) · [LeetCode](https://leetcode.com/u/Priyanshuagr2005/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/priyanshuagrwl?tab=activity) · [CodeChef](https://www.codechef.com/users/steam_steel_61) · [All repositories](https://github.com/priyanshuraj20?tab=repositories)
+### 01 · Rentora — Marketplace with reliable booking workflows
+
+<a href="https://rentora-sandy.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Open-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Rentora"/></a>
+<a href="https://github.com/priyanshuraj20/Rentora"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Rentora source"/></a>
+
+**The problem**  
+Finding nearby equipment is only one part of a marketplace. Booking conflicts, payment trust, handover verification, and keeping search data in sync are harder problems.
+
+**What I built**  
+A peer-to-peer marketplace with geolocation-aware discovery, booking lifecycle management, real-time chat, Razorpay payment flows, and background processing.
+
+**Engineering highlights**
+- Elasticsearch discovery with MongoDB geospatial fallback.
+- BullMQ + Redis workers for asynchronous email, booking updates, search sync, and media cleanup.
+- Socket.IO messaging and JWT-based authentication with RBAC and CSRF protection.
+- Photo-gated, time-limited handover/return PIN workflow.
+
+**Impact**  
+Connects discovery to a more controlled booking and handover journey, while moving slow or scheduled work out of request handlers.
+
+<sub>Stack: Node.js · Express · React · MongoDB · Redis · BullMQ · Elasticsearch · Socket.IO · Razorpay</sub>
+
+<br/>
+
+### 02 · MoleculeIQ — Pharmaceutical research workflow
+
+<a href="https://molecule-iq.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Open-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Open MoleculeIQ"/></a>
+<a href="https://github.com/priyanshuraj20/MoleculeIq"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="MoleculeIQ source"/></a>
+
+**The problem**  
+Researching a drug molecule can mean checking clinical trials, publications, regulatory signals, patents, and possible repurposing evidence across separate sources.
+
+**What I built**  
+A research platform that normalizes a molecule query, coordinates five specialist research agents, streams progress to the UI, and produces structured research dossiers.
+
+**Engineering highlights**
+- LangGraph orchestration with parallel research agents and isolated failures.
+- External evidence retrieval from ClinicalTrials.gov, Europe PMC, openFDA, PubChem, Open Targets, and ChEMBL.
+- Server-Sent Events (SSE) for live progress updates.
+- Provenance-aware scoring that excludes simulated or unverified commercial estimates from verified score calculations.
+- PDF and JSON report generation, with Redis caching.
+
+**Impact**  
+Brings multiple research sources into one traceable workflow, making evidence provenance and unavailable data visible instead of silently presenting estimates as facts.
+
+<sub>Stack: Python · FastAPI · LangGraph · React · PostgreSQL · Redis · Gemini · SSE</sub>
+
+<br/>
+
+### 03 · HealthBridge — Safer appointment booking & payments
+
+<a href="https://hospital-appointment-app-steel.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-Open-16a34a?style=for-the-badge&logo=vercel&logoColor=white" alt="Open HealthBridge"/></a>
+<a href="https://github.com/priyanshuraj20/HealthBridge-AI-powered-Healthcare-Access-Hospital-Management-Platform"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="HealthBridge source"/></a>
+
+**The problem**  
+Appointment systems must prevent two patients from booking the same doctor slot, verify payments server-side, and ensure users can only modify their own appointments.
+
+**What I built**  
+A healthcare appointment application with doctor discovery, slot booking, JWT authentication, Razorpay payments, and follow-up management.
+
+**Engineering highlights**
+- PostgreSQL partial unique index to protect active appointment slots against concurrent booking.
+- Razorpay HMAC-SHA256 signature verification and idempotent order creation.
+- Ownership checks on appointment mutations to reduce IDOR risk.
+- Prisma transactions for booking workflows.
+
+**Impact**  
+Moves critical booking and payment checks to the backend and database, instead of relying on the client to enforce correctness.
+
+<sub>Stack: React · Node.js · Express · PostgreSQL · Prisma · Razorpay</sub>
+
+---
+
+## 📌 Highlights
+
+<div align="center">
+
+| 1,000+ | 1908 | 1575 | Pre-Finalist |
+|:---:|:---:|:---:|:---:|
+| DSA problems solved | Peak LeetCode rating | CodeChef rating | Flipkart GRiD 8.0 |
+
+**B.Tech CSE · Parul University · CGPA 8.72/10**
+
+</div>
+
+## 🔭 What I'm working on
+
+- Strengthening backend engineering fundamentals and system design.
+- Building and refining full-stack products with real workflows.
+- Exploring LangChain, LangGraph, RAG, and evidence-grounded AI applications.
+- Practising DSA and improving problem-solving consistency.
+
+## 📊 Coding profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/Priyanshuagr2005/"><img src="https://img.shields.io/badge/LeetCode-1908%20peak-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.codechef.com/users/steam_steel_61"><img src="https://img.shields.io/badge/CodeChef-1575-5B4638?style=for-the-badge&logo=codechef" alt="CodeChef"/></a>
+  <a href="https://www.geeksforgeeks.org/profile/priyanshuagrwl?tab=activity"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+</p>
+
+## 🤝 Let's connect
+
+I'm always glad to connect with engineers, developers, and people building useful products.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/priyanshuraj2005">LinkedIn</a> ·
+  <a href="mailto:">Email</a> ·
+  <a href="https://personal-portfolio-eight-red-13.vercel.app/">Portfolio</a>
+</p>
+
+<div align="center">
+
+**Build with intent. Understand the problem. Make the solution count.**
+
+</div>
