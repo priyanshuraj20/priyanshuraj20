@@ -73,7 +73,7 @@ I like working on products where the engineering decisions solve a real user or 
   <a href="https://github.com/priyanshuraj20/Rentora"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Rentora source"/></a>
 </p>
 
-<a href="https://rentora-sandy.vercel.app/"><img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://rentora-sandy.vercel.app/" alt="Rentora live application homepage" width="760"/></a>
+<a href="https://rentora-sandy.vercel.app/"><img src="https://raw.githubusercontent.com/priyanshuraj20/Rentora/main/frontend/src/assets/hero/bike.jpg" alt="Rentora marketplace product preview" width="760"/></a>
 
 **Problem**  
 A marketplace needs more than listing discovery. Users also need dependable booking flows, secure payments, verified handovers, and up-to-date search results.
